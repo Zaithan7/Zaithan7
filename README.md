@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/Zaithan7">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C084FC&center=true&vCenter=true&width=640&lines=Hey+%F0%9F%91%8B+Welcome+to+my+profile+!;20+y%2Fo+Junior+Dev+from+France+%F0%9F%87%AB%F0%9F%87%B7;Low-level+%E2%80%A2+Systems+%E2%80%A2+Security+%E2%80%A2+Games;From+x86+assembly+to+Active+Directory+%F0%9F%9C%8F" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C084FC&center=true&vCenter=true&width=640&lines=Hey+%F0%9F%91%8B+Welcome+to+my+profile+!;22+y%2Fo+Junior+Dev+from+France+%F0%9F%87%AB%F0%9F%87%B7;Low-level+%E2%80%A2+Systems+%E2%80%A2+Security+%E2%80%A2+Games;From+x86+assembly+to+Active+Directory+%F0%9F%9C%8F" alt="Typing SVG" />
   </a>
 </p>
 
