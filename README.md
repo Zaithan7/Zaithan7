@@ -55,10 +55,10 @@ status:   Building cool stuff, one commit at a time ☕
   <img src="https://skillicons.dev/icons?i=linux,kali,windows&perline=8" alt="os" />
 </p>
 <p align="left">
-  <img src="https://img.shields.io/badge/Windows%20Active%20Directory-1a0b2e?style=for-the-badge&logo=windows&logoColor=c084fc" alt="Windows AD" />
+  <img src="https://img.shields.io/badge/Windows%20Active%20Directory-1a0b2e?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2MwODRmYyI%2BPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjEwLjUiIGhlaWdodD0iMTAuNSIvPjxyZWN0IHg9IjEyLjUiIHk9IjEiIHdpZHRoPSIxMC41IiBoZWlnaHQ9IjEwLjUiLz48cmVjdCB4PSIxIiB5PSIxMi41IiB3aWR0aD0iMTAuNSIgaGVpZ2h0PSIxMC41Ii8%2BPHJlY3QgeD0iMTIuNSIgeT0iMTIuNSIgd2lkdGg9IjEwLjUiIGhlaWdodD0iMTAuNSIvPjwvc3ZnPg%3D%3D" alt="Windows AD" />
   <img src="https://img.shields.io/badge/Proxmox-1a0b2e?style=for-the-badge&logo=proxmox&logoColor=c084fc" alt="Proxmox" />
   <img src="https://img.shields.io/badge/VMware-1a0b2e?style=for-the-badge&logo=vmware&logoColor=c084fc" alt="VMware" />
-  <img src="https://img.shields.io/badge/GNS3-1a0b2e?style=for-the-badge&logo=gns3&logoColor=c084fc" alt="GNS3" />
+  <img src="https://img.shields.io/badge/GNS3-1a0b2e?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2MwODRmYyIgc3Ryb2tlPSIjYzA4NGZjIiBzdHJva2Utd2lkdGg9IjEuOCI%2BPHBhdGggZD0iTTUgMThMMTIgNkwxOSAxOFoiIGZpbGw9Im5vbmUiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjYiIHI9IjMuMiIvPjxjaXJjbGUgY3g9IjUiIGN5PSIxOCIgcj0iMy4yIi8%2BPGNpcmNsZSBjeD0iMTkiIGN5PSIxOCIgcj0iMy4yIi8%2BPC9zdmc%2B" alt="GNS3" />
   <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1a0b2e?style=for-the-badge&logo=cisco&logoColor=c084fc" alt="Cisco Packet Tracer" />
 </p>
 
@@ -67,8 +67,8 @@ status:   Building cool stuff, one commit at a time ☕
   <img src="https://skillicons.dev/icons?i=mysql,postgres,docker,git,powershell,postman,bootstrap&perline=8" alt="tools" />
 </p>
 <p align="left">
-  <img src="https://img.shields.io/badge/SQL%20Server-1a0b2e?style=for-the-badge&logo=microsoftsqlserver&logoColor=c084fc" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/Oracle-1a0b2e?style=for-the-badge&logo=oracle&logoColor=c084fc" alt="Oracle" />
+  <img src="https://img.shields.io/badge/SQL%20Server-1a0b2e?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzA4NGZjIiBzdHJva2Utd2lkdGg9IjIiPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjUiIHJ4PSI4IiByeT0iMyIvPjxwYXRoIGQ9Ik00IDV2MTRjMCAxLjcgMy42IDMgOCAzczgtMS4zIDgtM1Y1TTQgMTJjMCAxLjcgMy42IDMgOCAzczgtMS4zIDgtMyIvPjwvc3ZnPg%3D%3D" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/Oracle-1a0b2e?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMS41IiB5PSI2IiB3aWR0aD0iMjEiIGhlaWdodD0iMTIiIHJ4PSI2IiBmaWxsPSJub25lIiBzdHJva2U9IiNjMDg0ZmMiIHN0cm9rZS13aWR0aD0iMyIvPjwvc3ZnPg%3D%3D" alt="Oracle" />
   <img src="https://img.shields.io/badge/XML-1a0b2e?style=for-the-badge&logo=xml&logoColor=c084fc" alt="XML" />
   <img src="https://img.shields.io/badge/Trello-1a0b2e?style=for-the-badge&logo=trello&logoColor=c084fc" alt="Trello" />
 </p>
@@ -91,9 +91,6 @@ status:   Building cool stuff, one commit at a time ☕
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaithan7&layout=donut&hide_border=true&bg_color=0d0716&title_color=c084fc&text_color=e9d5ff" alt="top langs" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Zaithan7&hide_border=true&bg_color=0d0716&color=e9d5ff&line=a855f7&point=f0abfc&area=true&area_color=7c3aed" alt="activity graph" width="100%" />
-</p>
 
 ---
 
