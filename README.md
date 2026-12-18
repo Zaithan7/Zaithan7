@@ -17,7 +17,7 @@
 ```yaml
 name:     Zaithan7
 location: France 🇫🇷  🍷🧀
-age:      20
+age:      22
 role:     Junior Developer
 focus:    [ Low-level & Systems, Security, Infra, Game dev ]
 status:   Building cool stuff, one commit at a time ☕
