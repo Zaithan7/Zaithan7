@@ -8,12 +8,6 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF2E63&center=true&vCenter=true&width=600&lines=Hey+%F0%9F%91%8B+Welcome+to+my+profile+!;20+y%2Fo+Junior+Dev+from+France+%F0%9F%87%AB%F0%9F%87%B7;Code+%E2%80%A2+Games+%E2%80%A2+Networks+%E2%80%A2+Infra;Always+learning+something+new+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=FrenchPower7&label=Profile%20views&color=ff2e63&style=flat-square" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/FrenchPower7?label=Followers&style=flat-square&color=8b5cf6" alt="followers" />
-</p>
-
 ---
 
 <!-- ═══════════════════════ ABOUT ME ═══════════════════════ -->
@@ -22,7 +16,7 @@
 ```yaml
 name:     FrenchPower7
 location: France 🇫🇷  🍷🧀
-age:      20
+age:      22
 role:     Junior Developer
 focus:    [ Software dev, Game dev, Networks & Infra ]
 status:   Building cool stuff, one commit at a time ☕
