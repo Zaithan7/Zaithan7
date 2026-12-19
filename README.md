@@ -28,14 +28,16 @@ status:   Building cool stuff, one commit at a time ☕
 <!-- ═══════════════════════ PROJECTS ═══════════════════════ -->
 ## 🚀 Currently working on
 
+<!-- LATEST-REPOS:START (mis à jour automatiquement chaque nuit) -->
 <p align="center">
-  <a href="https://github.com/Zaithan7/Snake">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Zaithan7&repo=Snake&hide_border=true&bg_color=0d0716&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff" alt="Snake" />
+  <a href="https://github.com/Zaithan7/Domination-HexScale">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Zaithan7&repo=Domination-HexScale&hide_border=true&bg_color=0d0716&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff" alt="Domination-HexScale" />
   </a>
-  <a href="https://github.com/Zaithan7/PokemonGame">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Zaithan7&repo=PokemonGame&hide_border=true&bg_color=0d0716&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff" alt="PokemonGame" />
+  <a href="https://github.com/Zaithan7/youtube-chanel-watcher">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Zaithan7&repo=youtube-chanel-watcher&hide_border=true&bg_color=0d0716&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff" alt="youtube-chanel-watcher" />
   </a>
 </p>
+<!-- LATEST-REPOS:END -->
 
 ---
 

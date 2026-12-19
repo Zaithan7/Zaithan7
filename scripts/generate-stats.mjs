@@ -4,7 +4,7 @@
 //   node scripts/generate-stats.mjs --demo                      -> fausses données (test)
 // Options d'env : GH_USER (défaut Zaithan7), OUT (défaut stats.svg)
 
-import { writeFileSync } from "node:fs";
+import { writeFileSync, readFileSync, existsSync } from "node:fs";
 
 const USER = process.env.GH_USER || "Zaithan7";
 const OUT = process.env.OUT || "stats.svg";
@@ -175,6 +175,35 @@ ${bars(s.weeks)}
 `;
 }
 
+// ─── Derniers dépôts dans le README ────────────────────────────────
+// Remplace ce qui est entre <!-- LATEST-REPOS:START ... --> et <!-- LATEST-REPOS:END -->
+// par les cartes des derniers dépôts publics modifiés (hors forks et dépôt de profil).
+const README = process.env.README || "README.md";
+const REPO_COUNT = Number(process.env.REPO_COUNT || 2);
+
+async function updateLatestRepos() {
+  if (!existsSync(README)) return;
+  const headers = process.env.GITHUB_TOKEN ? { Authorization: `bearer ${process.env.GITHUB_TOKEN}` } : {};
+  const res = await fetch(`https://api.github.com/users/${USER}/repos?sort=pushed&per_page=30`, { headers });
+  if (!res.ok) throw new Error(`Liste des dépôts : HTTP ${res.status}`);
+  const repos = (await res.json())
+    .filter((r) => !r.fork && !r.archived && r.name.toLowerCase() !== USER.toLowerCase())
+    .slice(0, REPO_COUNT);
+
+  const card = (name) =>
+    `  <a href="https://github.com/${USER}/${name}">\n` +
+    `    <img src="https://github-readme-stats.vercel.app/api/pin/?username=${USER}&repo=${encodeURIComponent(name)}` +
+    `&hide_border=true&bg_color=0d0716&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff" alt="${name}" />\n  </a>`;
+  const block = `<p align="center">\n${repos.map((r) => card(r.name)).join("\n")}\n</p>`;
+
+  const text = readFileSync(README, "utf8");
+  const re = /(<!-- LATEST-REPOS:START[^>]*-->)[\s\S]*?(<!-- LATEST-REPOS:END -->)/;
+  if (!re.test(text)) return;
+  writeFileSync(README, text.replace(re, `$1\n${block}\n$2`));
+  console.log(`✔ ${README} : ${repos.map((r) => r.name).join(", ")}`);
+}
+
 const days = DEMO ? demoDays() : await fetchDays();
 writeFileSync(OUT, render(computeStats(days)));
 console.log(`✔ ${OUT} généré pour ${USER}${DEMO ? " (démo)" : ""}`);
+if (!DEMO || process.argv.includes("--repos")) await updateLatestRepos();
