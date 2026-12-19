@@ -177,30 +177,50 @@ ${bars(s.weeks)}
 
 // ─── Derniers dépôts dans le README ────────────────────────────────
 // Remplace ce qui est entre <!-- LATEST-REPOS:START ... --> et <!-- LATEST-REPOS:END -->
-// par les cartes des derniers dépôts publics modifiés (hors forks et dépôt de profil).
+// par les cartes des dépôts de ta liste d'étoiles publique WORKING_LIST
+// (https://github.com/stars/<USER>/lists/<WORKING_LIST>), dans l'ordre de la liste.
+// Les dépôts privés n'apparaissent pas sur la page publique de la liste, donc jamais ici.
 const README = process.env.README || "README.md";
-const REPO_COUNT = Number(process.env.REPO_COUNT || 2);
+const REPO_COUNT = Number(process.env.REPO_COUNT || 4);
+const WORKING_LIST = process.env.WORKING_LIST || "working-on";
+
+async function fetchListRepos() {
+  const url = `https://github.com/stars/${USER}/lists/${WORKING_LIST}`;
+  const res = await fetch(url, { headers: { "User-Agent": "profile-readme-bot" } });
+  if (!res.ok) throw new Error(`Liste d'étoiles ${url} : HTTP ${res.status}`);
+  const html = await res.text();
+  const repos = [];
+  for (const m of html.matchAll(/<h2 class="h3">\s*<a href="\/([^/"]+)\/([^/"]+)">/g)) {
+    const full = `${m[1]}/${m[2]}`;
+    if (!repos.some((r) => r.full === full)) repos.push({ owner: m[1], name: m[2], full });
+  }
+  return repos.slice(0, REPO_COUNT);
+}
 
 async function updateLatestRepos() {
   if (!existsSync(README)) return;
-  const headers = process.env.GITHUB_TOKEN ? { Authorization: `bearer ${process.env.GITHUB_TOKEN}` } : {};
-  const res = await fetch(`https://api.github.com/users/${USER}/repos?sort=pushed&per_page=30`, { headers });
-  if (!res.ok) throw new Error(`Liste des dépôts : HTTP ${res.status}`);
-  const repos = (await res.json())
-    .filter((r) => !r.fork && !r.archived && r.name.toLowerCase() !== USER.toLowerCase())
-    .slice(0, REPO_COUNT);
+  let repos;
+  try {
+    repos = await fetchListRepos();
+  } catch (e) {
+    // On ne casse pas la carte de stats pour ça : le README garde ses projets actuels.
+    console.warn(`⚠ Projets non mis à jour : ${e.message}`);
+    return;
+  }
 
-  const card = (name) =>
-    `  <a href="https://github.com/${USER}/${name}">\n` +
-    `    <img src="https://github-readme-stats.vercel.app/api/pin/?username=${USER}&repo=${encodeURIComponent(name)}` +
+  const card = ({ owner, name }) =>
+    `  <a href="https://github.com/${owner}/${name}">\n` +
+    `    <img src="https://github-readme-stats.vercel.app/api/pin/?username=${owner}&repo=${encodeURIComponent(name)}` +
     `&hide_border=true&bg_color=0d0716&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff" alt="${name}" />\n  </a>`;
-  const block = `<p align="center">\n${repos.map((r) => card(r.name)).join("\n")}\n</p>`;
+  const block = repos.length
+    ? `<p align="center">\n${repos.map(card).join("\n")}\n</p>`
+    : `<p align="center"><i>🛠️ Nothing in progress right now… something is brewing.</i></p>`;
 
   const text = readFileSync(README, "utf8");
   const re = /(<!-- LATEST-REPOS:START[^>]*-->)[\s\S]*?(<!-- LATEST-REPOS:END -->)/;
   if (!re.test(text)) return;
   writeFileSync(README, text.replace(re, `$1\n${block}\n$2`));
-  console.log(`✔ ${README} : ${repos.map((r) => r.name).join(", ")}`);
+  console.log(`✔ ${README} : ${repos.map((r) => r.full).join(", ") || `liste ${WORKING_LIST} vide`}`);
 }
 
 const days = DEMO ? demoDays() : await fetchDays();
