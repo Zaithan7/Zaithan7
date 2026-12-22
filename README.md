@@ -28,8 +28,11 @@ status:   Building cool stuff, one commit at a time ☕
 <!-- ═══════════════════════ PROJECTS ═══════════════════════ -->
 ## 🚀 Currently working on
 
-<!-- LATEST-REPOS:START (liste d'étoiles "Working On", mise à jour chaque nuit) -->
+<!-- LATEST-REPOS:START (les 2 derniers projets publics, mis à jour chaque nuit) -->
 <p align="center">
+  <a href="https://github.com/Zaithan7/DindeTexturePAck">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Zaithan7&repo=DindeTexturePAck&hide_border=true&bg_color=0d0716&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff" alt="DindeTexturePAck" />
+  </a>
   <a href="https://github.com/Zaithan7/Domination-HexScale">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Zaithan7&repo=Domination-HexScale&hide_border=true&bg_color=0d0716&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff" alt="Domination-HexScale" />
   </a>
